@@ -47,8 +47,6 @@
       "Show the results of my latest listening test."
     ],
     "brandColor": "#7E22CE",
-    "brandColorDark": "#B57BF0",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "brandColorDark": "#B57BF0"
   }
 }
