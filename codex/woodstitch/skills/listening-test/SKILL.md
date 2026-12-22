@@ -16,7 +16,7 @@ If the user asks for "a MOS score" to decide between systems, MOS works, but say
 
 ## Flow
 
-1. **Design before spending.** Same text on both sides of every pair, same audio format and bitrate on both sides, one `passage` id per text, `system_a`/`system_b` labels. For a comparison of several systems, one pair per matchup and `per_participant: {"unique_by": ["passage"], "max_per": {"system": 7}}` so no listener hears one system often enough to recognise it. The create response warns when a design is underpowered; relay those warnings.
+1. **Design before spending.** Same text on both sides of every pair, same audio format and bitrate on both sides, one `passage` id per text, `system_a`/`system_b` labels. For a comparison of several systems, one pair per matchup and `per_participant: {"max_judgements": 7, "unique_by": ["passage"], "max_per": {"system": 7}}` so no listener hears one system often enough to recognise it (`max_judgements` is required and cannot exceed the number of passages). The create response warns when a design is underpowered; relay those warnings.
 2. **Audio:** pass public or signed URLs straight to `woodstitch_create_eval` (each clip is fetched once). For local files, upload them first through the API's `POST /v1/files` (multipart `file[]` parts, same Bearer key) and use the returned file ids. The hosted server can't read your disk.
 3. **Create and price** with `woodstitch_create_eval`. This charges nothing. Use `dry_run: true` to price without storing.
 4. **Show the user the quoted total and ask whether to start.** Never skip this.
