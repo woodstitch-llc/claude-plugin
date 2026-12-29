@@ -1,14 +1,20 @@
 # Woodstitch plugin for Claude Code and Codex
 
-Blinded human listening tests on your text-to-speech audio, from inside Claude Code, Codex or ChatGPT.
-Paid US listeners compare clips in pairs (which do they prefer? how much better? — preference and CMOS)
-or score them one at a time (MOS naturalness, or human or AI?), and you get results with 95% confidence intervals back.
+**Free text to speech in Claude**, plus **blinded human listening tests** for anyone building with a voice.
+
+- **Text to speech (free):** ask Claude to read something aloud, make a voiceover or turn a draft into an MP3.
+  12 English voices (American and British, female and male). You get a link to play and download the MP3;
+  in Claude Code it can also be saved into your project. Up to 5,000 characters per request and 10 free
+  minutes of audio a day.
+- **Human TTS evals (paid):** real US listeners compare clips in pairs (which do they prefer? how much better?
+  — preference and CMOS) or score them one at a time (MOS naturalness, or human or AI?), and you get results
+  with 95% confidence intervals back.
 
 The plugin connects Claude to the hosted Woodstitch MCP server at `https://api.woodstitch.com/mcp`
-(12 tools over the [Woodstitch API](https://woodstitch.com/docs); source on
-[GitHub](https://github.com/woodstitch-llc/woodstitch-mcp))
-and a `listening-test` skill that knows when a listening test is the right tool, how to design one that is
-not underpowered, and the one rule that matters with real money: show the quote before starting.
+(tools over the [Woodstitch API](https://woodstitch.com/docs); source on
+[GitHub](https://github.com/woodstitch-llc/woodstitch-mcp)) and two skills: `text-to-speech`, and
+`listening-test`, which knows when a listening test is the right tool, how to design one that is not
+underpowered, and the one rule that matters with real money: show the quote before starting.
 
 ## Install
 
@@ -17,7 +23,7 @@ not underpowered, and the one rule that matters with real money: show the quote 
 /plugin install tts-human-eval@woodstitch
 ```
 
-Pricing and templates work right away. The first time Claude needs your account (to quote or run a study), it
+Pricing and templates work right away. The first time Claude needs your account (to make speech, or to quote or run a study), it
 asks you to connect: sign in with Google or an emailed link and click Allow. Existing API-key users can choose "Connect with a key" on the same page.
 Nothing is installed or run on your machine; the hosted server at `https://api.woodstitch.com/mcp` does
 the work, and your audio goes only to your own study.

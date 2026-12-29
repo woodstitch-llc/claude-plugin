@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "woodstitch",
-  "description": "Woodstitch: blinded human listening tests on text-to-speech audio, run by paid listeners, through an MCP server and a skill.",
+  "description": "Woodstitch: free text to speech in Claude, plus blinded human listening tests on TTS audio, through an MCP server and two skills.",
   "owner": {
     "name": "Woodstitch LLC",
     "email": "support@woodstitch.com",
@@ -11,16 +11,19 @@
     {
       "name": "tts-human-eval",
       "source": "./",
-      "description": "Paid human listeners judge your TTS audio blind: pairwise preference, MOS, CMOS or human-vs-AI detection, with confidence intervals. Adds the Woodstitch MCP tools and a skill that knows when and how to run a listening test.",
+      "description": "Free text to speech in Claude (12 English voices, play or download MP3), plus paid human listeners who judge TTS blind: preference, MOS, CMOS or human-vs-AI detection, with confidence intervals.",
       "category": "testing",
       "tags": [
         "tts",
         "text-to-speech",
-        "human-eval",
-        "listening-test",
+        "read-aloud",
         "voice",
         "speech",
-        "evaluation",
+        "audio",
+        "mp3",
+        "voice-ai",
+        "human-eval",
+        "listening-test",
         "mcp"
       ]
     }
