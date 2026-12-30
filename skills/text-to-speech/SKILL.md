@@ -35,7 +35,7 @@ Natural voices take up to 5,000 characters per call; fast voices up to 50,000 (a
 
 ## Limits
 
-3 free hours of audio per account per day (resets 00:00 UTC) and 20 requests a minute. On `daily_limit`, tell the user when it resets. On `tts_unavailable`, the engine is briefly down: wait a minute and retry once.
+30 free minutes of audio per account per day (resets 00:00 UTC) and 20 requests a minute. On `daily_limit`, tell the user when it resets. On `tts_unavailable`, the engine is briefly down: wait a minute and retry once.
 
 ## Saving the file (Claude Code)
 
