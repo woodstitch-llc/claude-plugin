@@ -25,13 +25,13 @@ If the user doesn't pick, use `af_heart`. If they ask for "a man", "British" or 
 
 ## Long text
 
-Up to 5,000 characters per call (about 5 minutes of audio). For longer text, split at paragraph or sentence breaks and call once per part, in order, then give the user every link in order. Blank lines become short pauses.
+Up to 50,000 characters per call (about 50 minutes of audio), returned as one MP3. Only split text longer than that, at paragraph breaks, calling once per part in order. Markdown, links, tables and emoji are cleaned up before reading, so pass the text as it is. Blank lines become short pauses.
 
 Write the text the way it should be spoken: spell out symbols and abbreviations that would be read wrongly ("$5" is fine, but "e.g." reads better as "for example"), and drop markdown, URLs and code unless the user wants them read.
 
 ## Limits
 
-10 free minutes of audio per account per day (resets 00:00 UTC) and 20 requests a minute. On `daily_limit`, tell the user when it resets. On `tts_unavailable`, the engine is briefly down: wait a minute and retry once.
+30 free minutes of audio per account per day (resets 00:00 UTC) and 20 requests a minute. On `daily_limit`, tell the user when it resets. On `tts_unavailable`, the engine is briefly down: wait a minute and retry once.
 
 ## Saving the file (Claude Code)
 
