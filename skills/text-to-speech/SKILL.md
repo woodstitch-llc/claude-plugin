@@ -15,7 +15,9 @@ Free, with no payment. Links last 30 days. The first call asks the user to conne
 
 ## Voices
 
-`woodstitch_list_tts_voices` lists all 42 with language, accent, gender and a short description.
+`woodstitch_list_tts_voices` lists all 92 with language, accent, gender and a short description.
+
+**Genre voices** (natural, 49 of them, each with a name, role and category in `woodstitch_list_tts_voices`): stories, explainers, documentary, characters, ads, faith, kids, trailers, horror, truecrime. When the user asks for a style ("a horror narrator", "a documentary voice", "a hype trailer"), pick from that category, and if they're casting, offer 2-3 to compare.
 
 **Natural English voices** (most lifelike; up to 5,000 characters per call):
 `natural_june` (American female, clear; the default), `natural_heart` (American female, warm), `natural_bella` (American female, bright), `natural_michael` (American male, friendly), `natural_fenrir` (American male, deep), `natural_emma` (British female, polished), `natural_george` (British male, classic narrator).
