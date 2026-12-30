@@ -1,7 +1,7 @@
 {
   "name": "tts-human-eval",
   "displayName": "Woodstitch — Free Text to Speech (TTS) & Voice AI Evals",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "Free text to speech in Claude: turn any text into natural speech with 43 voices (natural English voices, plus Spanish, French, Hindi, Italian, Portuguese, Japanese and Mandarin) and get a link to play or download the MP3. Building with a voice? Paid human listeners can also judge your TTS blind (preference, MOS, CMOS or human-vs-AI detection, with confidence intervals). Adds the Woodstitch MCP tools and two skills: text-to-speech and listening-test. Some tools act on your account: text_to_speech makes audio (free), create_eval creates and prices a study (no charge), start_eval spends account credit up to the quote you approved, cancel_eval stops a study, delete_file deletes an uploaded file. No tool sends messages, publishes, or changes access.",
   "author": {
     "name": "Woodstitch LLC",
