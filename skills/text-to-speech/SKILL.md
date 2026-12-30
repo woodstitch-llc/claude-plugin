@@ -18,7 +18,7 @@ Free, with no payment. Links last 30 days. The first call asks the user to conne
 `woodstitch_list_tts_voices` lists all 42 with language, accent, gender and a short description.
 
 **Natural English voices** (most lifelike; up to 5,000 characters per call):
-`natural_heart` (American female, warm; the default), `natural_bella` (American female, bright), `natural_michael` (American male, friendly), `natural_fenrir` (American male, deep), `natural_emma` (British female, polished), `natural_george` (British male, classic narrator).
+`natural_june` (American female, clear; the default), `natural_heart` (American female, warm), `natural_bella` (American female, bright), `natural_michael` (American male, friendly), `natural_fenrir` (American male, deep), `natural_emma` (British female, polished), `natural_george` (British male, classic narrator).
 
 **Fast voices** (up to 50,000 characters per call, one MP3), in 8 languages:
 - English: `af_heart`, `af_bella`, `af_nicole`, `af_sarah`, `af_kore`, `af_aoede`, `am_michael`, `am_fenrir`, `am_puck` (American); `bf_emma`, `bm_george`, `bm_fable` (British)
@@ -27,7 +27,7 @@ Free, with no payment. Links last 30 days. The first call asks the user to conne
 - Japanese: `jf_alpha`, `jf_gongitsune`, `jf_nezumi`, `jf_tebukuro`, `jm_kumo`
 - Mandarin: `zf_xiaobei`, `zf_xiaoxiao`, `zf_xiaoyi`, `zm_yunjian`, `zm_yunxia`, `zm_yunyang`
 
-Leave `voice` empty unless the user asks for something: English text up to 5,000 characters then gets `natural_heart`, longer text gets `af_heart`. For text in another language, pass a voice of that language. If they ask for "a man", "British" or a mood, choose the closest voice and say which one you used. `speed` runs from 0.5 to 2.0.
+Leave `voice` empty unless the user asks for something: English text up to 5,000 characters then gets `natural_june`, longer text gets `af_heart`. For text in another language, pass a voice of that language. If they ask for "a man", "British" or a mood, choose the closest voice and say which one you used. `speed` runs from 0.5 to 2.0.
 
 ## Long text
 
