@@ -11,7 +11,7 @@
     {
       "name": "tts-human-eval",
       "source": "./",
-      "description": "Free text to speech in Claude (12 English voices, play or download MP3), plus paid human listeners who judge TTS blind: preference, MOS, CMOS or human-vs-AI detection, with confidence intervals.",
+      "description": "Free text to speech in Claude (42 voices in 8 languages, play or download MP3), plus paid human listeners who judge TTS blind: preference, MOS, CMOS or human-vs-AI detection, with confidence intervals.",
       "category": "testing",
       "tags": [
         "tts",

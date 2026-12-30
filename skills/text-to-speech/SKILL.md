@@ -5,7 +5,7 @@ description: Free text to speech through Woodstitch. Use when the user wants tex
 
 # Free text to speech on Woodstitch
 
-`woodstitch_text_to_speech(text, voice="af_heart", speed=1.0)` turns text into natural speech and returns:
+`woodstitch_text_to_speech(text, voice="", speed=1.0)` turns text into natural speech and returns:
 
 - `player_url`: a page where the user plays the audio and downloads the MP3. Give the user this link.
 - `mp3_url`: the MP3 file itself.
@@ -15,19 +15,23 @@ Free, with no payment. Links last 30 days. The first call asks the user to conne
 
 ## Voices
 
-`woodstitch_list_tts_voices` lists them with a short description. English only:
+`woodstitch_list_tts_voices` lists all 42 with language, accent, gender and a short description.
 
-- American female: `af_heart` (default, warm and natural), `af_bella` (bright, expressive), `af_nicole` (soft, close-mic), `af_sarah`, `af_kore`, `af_aoede`
-- American male: `am_michael` (steady, friendly), `am_fenrir` (deep), `am_puck` (upbeat)
-- British: `bf_emma` (female, polished), `bm_george` (male, classic narrator), `bm_fable` (male, storyteller)
+**Natural English voices** (most lifelike; up to 5,000 characters per call):
+`natural_heart` (American female, warm; the default), `natural_bella` (American female, bright), `natural_michael` (American male, friendly), `natural_fenrir` (American male, deep), `natural_emma` (British female, polished), `natural_george` (British male, classic narrator).
 
-If the user doesn't pick, use `af_heart`. If they ask for "a man", "British" or a mood, choose the closest voice and say which one you used. `speed` runs from 0.5 to 2.0.
+**Fast voices** (up to 50,000 characters per call, one MP3), in 8 languages:
+- English: `af_heart`, `af_bella`, `af_nicole`, `af_sarah`, `af_kore`, `af_aoede`, `am_michael`, `am_fenrir`, `am_puck` (American); `bf_emma`, `bm_george`, `bm_fable` (British)
+- Spanish: `ef_dora`, `em_alex`, `em_santa` · French: `ff_siwis` · Italian: `if_sara`, `im_nicola`
+- Brazilian Portuguese: `pf_dora`, `pm_alex`, `pm_santa` · Hindi: `hf_alpha`, `hf_beta`, `hm_omega`, `hm_psi`
+- Japanese: `jf_alpha`, `jf_gongitsune`, `jf_nezumi`, `jf_tebukuro`, `jm_kumo`
+- Mandarin: `zf_xiaobei`, `zf_xiaoxiao`, `zf_xiaoyi`, `zm_yunjian`, `zm_yunxia`, `zm_yunyang`
+
+Leave `voice` empty unless the user asks for something: English text up to 5,000 characters then gets `natural_heart`, longer text gets `af_heart`. For text in another language, pass a voice of that language. If they ask for "a man", "British" or a mood, choose the closest voice and say which one you used. `speed` runs from 0.5 to 2.0.
 
 ## Long text
 
-Up to 50,000 characters per call (about 50 minutes of audio), returned as one MP3. Only split text longer than that, at paragraph breaks, calling once per part in order. Markdown, links, tables and emoji are cleaned up before reading, so pass the text as it is. Blank lines become short pauses.
-
-Write the text the way it should be spoken: spell out symbols and abbreviations that would be read wrongly ("$5" is fine, but "e.g." reads better as "for example"), and drop markdown, URLs and code unless the user wants them read.
+Natural voices take up to 5,000 characters per call; fast voices up to 50,000 (about 50 minutes, one MP3). For longer English text, either use a fast voice in one call, or split at paragraph breaks and call a natural voice once per part, in order. Markdown, links, tables and emoji are cleaned up before reading, so pass the text as it is. Blank lines become short pauses.
 
 ## Limits
 

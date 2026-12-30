@@ -3,7 +3,8 @@
 **Free text to speech in Claude**, plus **blinded human listening tests** for anyone building with a voice.
 
 - **Text to speech (free):** ask Claude to read something aloud, make a voiceover or turn a draft into an MP3.
-  12 English voices (American and British, female and male). You get a link to play and download the MP3;
+  42 voices: 6 natural English voices plus fast voices in English, Spanish, French, Hindi, Italian,
+  Brazilian Portuguese, Japanese and Mandarin. You get a link to play and download the MP3;
   in Claude Code it can also be saved into your project. Up to 50,000 characters per request (one MP3) and 30 free
   minutes of audio a day.
 - **Human TTS evals (paid):** real US listeners compare clips in pairs (which do they prefer? how much better?
