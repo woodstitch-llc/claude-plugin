@@ -1,8 +1,8 @@
 {
   "name": "tts-human-eval",
   "displayName": "Woodstitch — Free Text to Speech (TTS) & Voice AI Evals",
-  "version": "0.5.3",
-  "description": "Free text to speech in Claude: read aloud, voiceovers and narration for TikTok, YouTube, ads, podcasts, audiobooks and lessons. 92 natural AI voices, including genre voices for horror, documentary, trailers, kids' stories and ads, plus 8 languages; play it in the chat or download the MP3. Building with a voice? Paid human listeners can also judge your TTS blind. Adds the Woodstitch MCP tools and two skills: text-to-speech and listening-test. Some tools act on your account: text_to_speech makes audio (free up to 30 minutes a day, then credits you approve), create_eval creates and prices a study (no charge), start_eval spends account credit up to the quote you approved, cancel_eval stops a study, delete_file deletes an uploaded file. No tool sends messages, publishes, or changes access.",
+  "version": "0.5.4",
+  "description": "Free text to speech (TTS) in Claude: have any text read aloud, or add narration and voiceovers to scripts, lessons, podcasts and audiobooks, in 92 natural stock voices across 8 languages, then play it in the chat or download the MP3. Building with a voice? Paid human listeners can also judge your TTS blind (preference, MOS, CMOS or human-vs-AI detection, with confidence intervals). Adds the Woodstitch MCP tools and two skills: text-to-speech and listening-test. Some tools act on your account: text_to_speech makes audio (free up to 30 minutes a day, then credits you approve), create_eval creates and prices a study (no charge), start_eval spends account credit up to the quote you approved, cancel_eval stops a study, delete_file deletes an uploaded file. No tool sends messages, publishes, or changes access.",
   "author": {
     "name": "Woodstitch LLC",
     "email": "support@woodstitch.com",
@@ -36,8 +36,6 @@
     "ai voice",
     "audiobook",
     "podcast",
-    "tiktok voice",
-    "youtube voiceover",
     "narrate",
     "narrator",
     "free tts"
