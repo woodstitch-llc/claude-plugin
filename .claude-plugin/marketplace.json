@@ -11,7 +11,7 @@
     {
       "name": "tts-human-eval",
       "source": "./",
-      "description": "Free text to speech in Claude: read aloud, voiceovers and narration for TikTok, YouTube, ads, podcasts, audiobooks and lessons. 92 natural AI voices, including genre voices for horror, documentary, trailers, kids' stories and ads, plus 8 languages; play it in the chat or download the MP3. Building w",
+      "description": "Free text to speech in Claude: read aloud, voiceovers and narration for TikTok, YouTube, ads, podcasts, audiobooks and lessons, with 92 natural voices in 8 languages. Plus paid human listeners who judge TTS blind.",
       "category": "testing",
       "tags": [
         "tts",
