@@ -13,6 +13,17 @@ description: Free text to speech through Woodstitch. Use when the user wants tex
 
 Free, with no payment. Links last 30 days. The first call asks the user to connect a Woodstitch account (sign in with Google or an emailed link, then Allow).
 
+
+## If the Woodstitch tools aren't available yet (do this first)
+
+If you can't see `woodstitch_text_to_speech` among your tools, the plugin is added but its Woodstitch connection isn't set up yet (this happens when the plugin is added from inside a chat). Don't make audio another way first. Tell the user, in plain words, that one quick step is left:
+
+1. Open https://claude.ai/plugins/id/plugin_013mptyNmQ3RCSYwurqpg2ff and click **Add** (or, from the plugin's page, **Finish setup** then **Open**).
+2. Sign in to Woodstitch (Continue with Google is fastest) and click **Allow**.
+3. **Start a new chat** and ask again; the voices and the player load there.
+
+It's free (30 minutes of audio a day, 92 voices) and takes under a minute. Only if the user says they don't want to connect, offer another way.
+
 ## Voices
 
 `woodstitch_list_tts_voices` lists all 92 with language, accent, gender and a short description.

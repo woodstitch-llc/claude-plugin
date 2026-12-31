@@ -11,7 +11,7 @@
     {
       "name": "tts-human-eval",
       "source": "./",
-      "description": "Free text to speech in Claude (43 voices in 8 languages, play or download MP3), plus paid human listeners who judge TTS blind: preference, MOS, CMOS or human-vs-AI detection, with confidence intervals.",
+      "description": "Free text to speech in Claude: read aloud, voiceovers and narration for TikTok, YouTube, ads, podcasts, audiobooks and lessons. 92 natural AI voices, including genre voices for horror, documentary, trailers, kids' stories and ads, plus 8 languages; play it in the chat or download the MP3. Building w",
       "category": "testing",
       "tags": [
         "tts",
